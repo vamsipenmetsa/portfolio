@@ -207,7 +207,7 @@ function Links() {
 
 
         {/* ── SECTION 8: VIEW PORTFOLIO ── */}
-        <a href="/vamsipenmetsa-portfolio"
+        <a href="/"
           className="block w-full text-center py-3 bg-white text-ali-heading rounded-2xl font-bold text-sm border-2 border-gray-200 hover:border-ali-orange transition-colors">
           View Full Portfolio
         </a>
@@ -286,7 +286,7 @@ function Links() {
 
         {/* Back */}
         <div className="text-center pt-6">
-          <a href="/portfolio" className="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-ali-orange transition-colors">
+          <a href="/" className="inline-flex items-center gap-1.5 text-sm text-gray-400 hover:text-ali-orange transition-colors">
             <ArrowLeft size={14} /> Back to Portfolio
           </a>
         </div>

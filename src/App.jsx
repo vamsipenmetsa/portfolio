@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Recognition from './Recognition.jsx';
 import BusinessCard from './BusinessCard.jsx';
+import Speaking from './Speaking.jsx';
 import { Menu, X, Github, Linkedin, Mail, ArrowRight, BookOpen, Cloud, Terminal, Code, Instagram, Calendar, Mic, Users, MapPin, Quote, Megaphone, Rss, ChevronDown } from 'lucide-react';
 
 function App() {
@@ -38,13 +39,14 @@ function App() {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-8">
+            <a href="#speaking" className="font-sans font-medium hover:text-ali-orange transition-colors">Speaking</a>
             <a href="#services" className="font-sans font-medium hover:text-ali-orange transition-colors">Services</a>
             <a href="#recognition" className="font-sans font-medium hover:text-ali-orange transition-colors">Recognition</a>
             <a href="#talks" className="font-sans font-medium hover:text-ali-orange transition-colors">Talks</a>
             <a href="#about" className="font-sans font-medium hover:text-ali-orange transition-colors">About</a>
             <a href="#products" className="font-sans font-medium hover:text-ali-orange transition-colors">Products</a>
             <a href="#collaborate" className="font-sans font-medium hover:text-ali-orange transition-colors">Collaborate</a>
-            <a href="/portfolio/links" className="font-sans font-medium hover:text-ali-blue-dark transition-colors">Links</a>
+            <a href="/links/"className="font-sans font-medium hover:text-ali-blue-dark transition-colors">Links</a>
             <a href="https://topmate.io/vamsipenmetsa/1755002" target="_blank" rel="noopener noreferrer" className="px-6 py-2.5 bg-ali-orange text-white rounded-full font-bold hover:bg-ali-blue-dark hover:shadow-lg transition-all transform hover:scale-105 shadow-sm">
               Book a Session
             </a>
@@ -62,6 +64,7 @@ function App() {
         {isMenuOpen && (
           <div className="md:hidden absolute top-full left-0 w-full bg-white shadow-xl z-50 border-t border-gray-100">
             <div className="p-4 space-y-4">
+              <a href="#speaking" className="block font-medium p-2 hover:bg-ali-cream rounded" onClick={toggleMenu}>Speaking</a>
               <a href="#services" className="block font-medium p-2 hover:bg-ali-cream rounded" onClick={toggleMenu}>Services</a>
               <a href="#recognition" className="block font-medium p-2 hover:bg-ali-cream rounded" onClick={toggleMenu}>Recognition</a>
               <a href="#talks" className="block font-medium p-2 hover:bg-ali-cream rounded" onClick={toggleMenu}>Talks</a>
@@ -105,7 +108,7 @@ function App() {
 
           {/* Text Side */}
           <div className="w-full md:w-7/12 text-center md:text-left space-y-5">
-            <p className="text-sm font-bold tracking-widest uppercase text-ali-blue-dark">Enterprise AI Adoption Lead &amp; Systems Architect · Regulated Finance</p>
+            <p className="text-sm font-bold tracking-widest uppercase text-ali-blue-dark">AI Systems Architect · Conference Speaker · Agentic AI in Regulated Environments</p>
             <h1 className="text-4xl md:text-6xl font-serif font-bold text-ali-heading leading-tight">
               From Manual Tester to AI Systems Architect —
               <span className="block text-ali-orange relative">
@@ -124,8 +127,13 @@ function App() {
               </span> and future-proof their careers with AI.
             </p>
 
+            <p className="inline-flex items-center gap-2 text-sm font-bold px-4 py-2 bg-ali-orange/10 text-ali-heading rounded-full">
+              <Mic size={16} className="text-ali-orange" /> Two talks in one day: WAWTech opening session and Cloudyna evening meetup
+            </p>
+
             {/* Trust Bar */}
             <div className="flex flex-wrap gap-3 justify-center md:justify-start pt-2">
+              <span className="text-xs font-bold px-3 py-1.5 bg-ali-orange/15 text-ali-orange rounded-full">WAWTech 2026 · Opened Engineering Stage</span>
               <span className="text-xs font-bold px-3 py-1.5 bg-ali-blue/15 text-ali-blue-dark rounded-full">9X Azure Certified</span>
               <span className="text-xs font-bold px-3 py-1.5 bg-ali-orange/15 text-ali-orange rounded-full">200+ Technical Interviews</span>
               <span className="text-xs font-bold px-3 py-1.5 bg-ali-yellow/20 text-yellow-700 rounded-full">CEO&rsquo;s Bravo · AI Adoption</span>
@@ -135,8 +143,11 @@ function App() {
             </div>
 
             <div className="pt-4 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-              <a href="https://topmate.io/vamsipenmetsa/1755002" target="_blank" rel="noopener noreferrer" className="px-8 py-3.5 bg-ali-orange text-white rounded-full font-bold hover:bg-ali-blue-dark transition-all glow-cta">
-                Book a 1:1 Session <ArrowRight size={18} className="inline ml-1 -mt-0.5" />
+              <a href="#invite" className="px-8 py-3.5 bg-ali-orange text-white rounded-full font-bold hover:bg-ali-blue-dark transition-all glow-cta">
+                Invite Me to Speak <ArrowRight size={18} className="inline ml-1 -mt-0.5" />
+              </a>
+              <a href="https://topmate.io/vamsipenmetsa/1755002" target="_blank" rel="noopener noreferrer" className="px-8 py-3.5 bg-white text-ali-heading border-2 border-gray-200 rounded-full font-bold hover:border-ali-orange hover:shadow-lg transition-all">
+                Book a 1:1 Session
               </a>
               <a href="#products" className="px-8 py-3.5 bg-white text-ali-heading border-2 border-gray-200 rounded-full font-bold hover:border-ali-orange hover:shadow-lg transition-all">
                 📚 Products & Resources
@@ -148,6 +159,10 @@ function App() {
       </section>
 
       {/* Section divider */}
+      <div className="section-divider mx-4" aria-hidden="true" />
+
+      <Speaking />
+
       <div className="section-divider mx-4" aria-hidden="true" />
 
       {/* Services Section */}
@@ -551,9 +566,9 @@ function App() {
               </p>
 
               <div className="grid grid-cols-3 gap-2 mb-5">
-                {['FinServ', 'IMF', 'WTW', 'UBS', 'Corteva', 'Microsoft'].map((company) => (
-                  <div key={company} className="bg-ali-cream p-2 rounded-lg text-center">
-                    <p className="font-bold text-xs text-ali-heading">{company}</p>
+                {['Azure', 'SRE', 'DevOps', 'Python', 'AWS', 'Agentic AI'].map((area) => (
+                  <div key={area} className="bg-ali-cream p-2 rounded-lg text-center">
+                    <p className="font-bold text-xs text-ali-heading">{area}</p>
                   </div>
                 ))}
               </div>
@@ -741,7 +756,7 @@ function App() {
                 </div>
                 <div>
                   <h3 className="text-xl font-serif font-bold text-ali-heading">Career Highlights</h3>
-                  <p className="text-xs text-gray-400 mt-0.5">Global enterprise clients across finance & tech</p>
+                  <p className="text-xs text-gray-400 mt-0.5">Enterprise AI, regulated environments</p>
                 </div>
               </div>
               <div className="grid sm:grid-cols-2 gap-4">
@@ -749,9 +764,9 @@ function App() {
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 rounded-full bg-ali-blue-dark mt-2 flex-shrink-0"></div>
                     <div>
-                      <p className="font-bold text-sm text-ali-blue-dark">Regulated Financial Services</p>
-                      <p className="text-sm font-medium text-ali-heading mt-0.5">AI Systems Architect & Platform Engineer</p>
-                      <p className="text-xs text-gray-500 mt-1">ML Models for Regulated Finance</p>
+                      <p className="font-bold text-sm text-ali-blue-dark">EPAM Enterprise Clients</p>
+                      <p className="text-sm font-medium text-ali-heading mt-0.5">AI Systems Architect</p>
+                      <p className="text-xs text-gray-500 mt-1">Agentic AI in regulated environments</p>
                     </div>
                   </div>
                 </div>
@@ -759,9 +774,9 @@ function App() {
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 rounded-full bg-ali-orange mt-2 flex-shrink-0"></div>
                     <div>
-                      <p className="font-bold text-sm text-ali-orange">IMF iData</p>
-                      <p className="text-sm font-medium text-ali-heading mt-0.5">Site Reliability Engineer</p>
-                      <p className="text-xs text-gray-500 mt-1">SRE lead for international financial platform</p>
+                      <p className="font-bold text-sm text-ali-orange">EPAM AI Ambassador</p>
+                      <p className="text-sm font-medium text-ali-heading mt-0.5">Enterprise AI adoption</p>
+                      <p className="text-xs text-gray-500 mt-1">AI platform governance and community enablement</p>
                     </div>
                   </div>
                 </div>
@@ -769,9 +784,9 @@ function App() {
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 rounded-full bg-ali-blue-dark mt-2 flex-shrink-0"></div>
                     <div>
-                      <p className="font-bold text-sm text-ali-blue-dark">Willis Towers Watson</p>
-                      <p className="text-sm font-medium text-ali-heading mt-0.5">DevOps Engineer</p>
-                      <p className="text-xs text-gray-500 mt-1">Azure cloud migration & automation</p>
+                      <p className="font-bold text-sm text-ali-blue-dark">Technical Interviewer</p>
+                      <p className="text-sm font-medium text-ali-heading mt-0.5">200+ interviews</p>
+                      <p className="text-xs text-gray-500 mt-1">Azure, SRE, DevOps, Python and AWS</p>
                     </div>
                   </div>
                 </div>
@@ -779,9 +794,9 @@ function App() {
                   <div className="flex items-start gap-3">
                     <div className="w-2 h-2 rounded-full bg-ali-orange mt-2 flex-shrink-0"></div>
                     <div>
-                      <p className="font-bold text-sm text-ali-orange">UBS Switzerland</p>
-                      <p className="text-sm font-medium text-ali-heading mt-0.5">Cloud Engineer</p>
-                      <p className="text-xs text-gray-500 mt-1">Cloud migration for global banking</p>
+                      <p className="font-bold text-sm text-ali-orange">EPAM AI Hackathon 2025</p>
+                      <p className="text-sm font-medium text-ali-heading mt-0.5">Organiser</p>
+                      <p className="text-xs text-gray-500 mt-1">Enterprise-wide AI adoption event</p>
                     </div>
                   </div>
                 </div>

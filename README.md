@@ -1,6 +1,6 @@
 # Vamsi Penmetsa - Portfolio
 
-🌐 **Live Website**: [https://vamsipenmetsa.github.io/portfolio/](https://vamsipenmetsa.github.io/portfolio/)
+🌐 **Live Website**: [https://vamsipenmetsa.com/](https://vamsipenmetsa.com/)
 
 Personal portfolio website showcasing my work as a Lead DevOps Engineer, AI Enthusiast, and content creator.
 
