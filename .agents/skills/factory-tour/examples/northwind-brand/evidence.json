@@ -1,0 +1,15 @@
+{
+ "brand": "Northwind Insurance",
+ "collected": "2026-11-29",
+ "items": [
+  {"id": "E1", "source": "S1", "kind": "color", "value": "#0b6e99", "context": "Northwind teal for actions"},
+  {"id": "E2", "source": "S1", "kind": "color", "value": "#f2b134", "context": "signal yellow for highlights"},
+  {"id": "E3", "source": "S1", "kind": "color", "value": "#10202b", "context": "ink"},
+  {"id": "E4", "source": "S1", "kind": "color", "value": "#ffffff", "context": "white"},
+  {"id": "E5", "source": "S1", "kind": "color", "value": "#f3f6f8", "context": "panels"},
+  {"id": "E6", "source": "S1", "kind": "color", "value": "#d6dde3", "context": "rules"},
+  {"id": "E7", "source": "S2", "kind": "logo", "value": "assets/logo.svg", "context": "fills #0b6e99 and #f2b134"},
+  {"id": "E8", "source": "S1", "kind": "font", "value": "Barlow", "context": "headlines"},
+  {"id": "E9", "source": "S1", "kind": "font", "value": "Inter", "context": "text"}
+ ]
+}

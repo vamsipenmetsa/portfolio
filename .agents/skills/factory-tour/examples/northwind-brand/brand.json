@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "client": {
+  "name": "Northwind Insurance",
+  "slug": "northwind-brand",
+  "accounts": ["Northwind Insurance", "Northwind"],
+  "domain": "northwind.example",
+  "industry": "insurance",
+  "makes": "Home, motor and travel insurance (a fictional client for the example)",
+  "status": "approved",
+  "researched": "2026-11-29",
+  "approved": "2026-11-29",
+  "from": ["S1"],
+  "basis": "official"
+ },
+ "logo": {
+  "primary": {"file": "assets/logo.svg", "from": ["S2"], "basis": "official"},
+  "symbol": {"file": "assets/mark.svg", "from": ["S2"], "basis": "derived", "why": "the N-compass alone stays readable at 16–24 px"},
+  "wordmark": "Northwind",
+  "clearSpace": 0.25,
+  "minPx": 16,
+  "colors": ["#0b6e99", "#f2b134"]
+ },
+ "color": {
+  "primary": {"hex": "#0b6e99", "name": "Northwind teal", "from": ["S1"], "basis": "official"},
+  "secondary": [{"hex": "#f2b134", "name": "Signal yellow", "from": ["S1"], "basis": "official"}],
+  "accents": [],
+  "neutrals": {"ink": "#10202b", "paper": "#ffffff", "panel": "#f3f6f8", "line": "#d6dde3", "from": ["S1"], "basis": "official"},
+  "proportion": "White and ink carry the page; teal marks actions; yellow only in the logo's lowest wind line."
+ },
+ "type": {
+  "display": {"family": "Barlow", "license": "open", "use": "Barlow", "google": "Barlow:wght@500;600;700;800", "weight": 700, "tracking": "-.01em", "from": ["S1"], "basis": "official"},
+  "text": {"family": "Inter", "license": "open", "use": "Inter", "google": "Inter:wght@400;500;600;700;800", "weight": 400, "from": ["S1"], "basis": "official"},
+  "labels": {"case": "upper", "tracking": ".12em"}
+ },
+ "shape": {"radius": 6, "rules": "hairline", "surfaces": "flat", "density": "airy", "from": ["S1"], "basis": "official"},
+ "motif": {"kind": "waves", "count": 3, "angle": 0, "colors": ["primary"], "name": "Wind lines", "from": ["S2"], "basis": "derived", "why": "the three wind lines of the logo"},
+ "style": {"personality": ["calm", "reliable", "clear"], "ui": {"progress": "default", "wipe": "none", "tiles": "default", "labels": "upper", "corner": true}, "basis": "inferred", "why": "a calm insurer: no broadcast effects, capitals for labels as in the brief", "from": ["S1"]},
+ "imagery": {"style": "Calm homes and streets at dusk", "treatment": "full", "hero": [], "gallery": []},
+ "objects": [
+  {"id": "umbrella", "name": "Umbrella", "why": "protection, the insurer's everyday symbol", "shape": "an eight-panel canopy on a pole with a hooked handle", "colors": ["primary", "paper", "ink"], "scale": "landmark", "slots": ["landmark"], "builder": "objects.js:umbrella", "from": ["S1"], "basis": "inferred"},
+  {"id": "house", "name": "House", "why": "home insurance", "shape": "a gabled house with a teal roof", "colors": ["paper", "primary", "ink"], "scale": "medium", "slots": ["yard"], "builder": "objects.js:house", "from": ["S1"], "basis": "inferred"},
+  {"id": "policy-box", "name": "Policy box", "why": "every claim ends as a policy decision on file", "shape": "an archive box in teal with the mark", "colors": ["primary", "paper"], "scale": "small", "slots": ["item", "cargo"], "builder": "objects.js:policy-box", "from": ["S1"], "basis": "inferred"}
+ ],
+ "world": {"preset": "generic", "props": [], "basis": "inferred", "why": "insurance has no industrial yard; the house stands for the homes it covers", "from": ["S1"]},
+ "gaps": [{"what": "hero photograph", "fallback": "the logo and the wind lines on the brand's dark"}],
+ "sources": "sources.json"
+}
