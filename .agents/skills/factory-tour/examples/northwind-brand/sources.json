@@ -1,0 +1,9 @@
+{
+ "brand": "Northwind Insurance",
+ "researched": "2026-11-29",
+ "queries": ["Northwind Insurance brand guidelines", "Northwind Insurance logo svg", "Northwind Insurance typeface"],
+ "sources": [
+  {"id": "S1", "file": "brief.md", "kind": "user", "title": "Northwind Insurance brand brief (fictional)", "why": "the example's only source", "accessed": "2026-11-29", "status": "file"},
+  {"id": "S2", "file": "assets/logo.svg", "kind": "logo", "title": "Northwind logo (drawn for the example)", "why": "primary mark", "accessed": "2026-11-29", "status": "file"}
+ ]
+}

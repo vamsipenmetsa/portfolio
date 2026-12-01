@@ -1,0 +1,72 @@
+{
+  "line": {
+    "steps": [
+      {
+        "step": 1,
+        "kind": "intake",
+        "out": "A Jira ticket labelled ai-story",
+        "src": [
+          "automation.flow[0]"
+        ]
+      },
+      {
+        "step": 2,
+        "kind": "analysis",
+        "out": "A story and its acceptance criteria",
+        "src": [
+          "automation.flow[1]"
+        ]
+      },
+      {
+        "step": 3,
+        "kind": "build",
+        "out": "Code, tests and an open merge request",
+        "src": [
+          "automation.flow[2]"
+        ]
+      },
+      {
+        "step": 4,
+        "kind": "check",
+        "out": "A merge request gated by SonarQube and the team's rules",
+        "src": [
+          "automation.flow[3]"
+        ]
+      },
+      {
+        "step": 5,
+        "kind": "decision",
+        "name": "Engineer review",
+        "out": "A reviewed and approved merge request",
+        "src": [
+          "automation.flow[4]"
+        ]
+      }
+    ]
+  },
+  "slides": [
+    {"slide": 1, "nativeTitle": "Northwind Claims", "lead": "Ticket to merge request in 3.4 days instead of 6.1.", "say": "Claims stories used to be written by hand, and QA found the gaps a week later. A story took 6.1 days to reach a merge request. Follow one story through Northwind's factory to see where that changed, and where an engineer still decides.", "src": ["context.baseline", "stages[0].metrics[0]", "northStar.shiftFrom"]},
+    {"slide": 5, "nativeTitle": "Follow one story through every step", "say": "Here is the whole line. A Jira label starts the run. One agent writes the story, a second writes the code, SonarQube and the team's rules check it, and an engineer approves.", "src": ["automation.flow", "automation.trigger"]},
+    {"slide": 6, "nativeTitle": "Jira ticket labelled ai-story", "say": "A ticket gets the ai-story label, and the label starts a GitLab CI job.", "note": "A nightly schedule re-runs failed stories. If asked who runs it besides its author, open How a run starts, the first backup slide after Thank you.", "src": ["automation.flow[0]", "automation.trigger"]},
+    {"slide": 7, "nativeTitle": "Inside the intake gate", "say": "A Jira label on the ticket starts a GitLab CI job, and GitLab picks the ticket up from here.", "src": ["automation.flow[0]", "automation.trigger"]},
+    {"slide": 8, "nativeTitle": "Agent writes the story and acceptance criteria from Jira and Confluence", "say": "The first agent reads the ticket and the claims rules in Confluence, then writes the story and its acceptance criteria.", "src": ["automation.flow[1]", "coverage.sources"]},
+    {"slide": 9, "nativeTitle": "Inside the story agent", "say": "Inside, the story agent reads the Jira ticket and the claims rules in Confluence. The story leaves with its acceptance criteria.", "src": ["automation.flow[1]", "architecture.summary", "coverage.sources"]},
+    {"slide": 10, "nativeTitle": "Agent writes the code and the tests, opens a merge request", "say": "The next agent writes the code and the unit tests and opens a merge request.", "src": ["automation.flow[2]"]},
+    {"slide": 11, "nativeTitle": "Inside the code agent", "say": "Inside, the code agent works through the change, writes the unit tests and opens the merge request for the next gate.", "src": ["automation.flow[2]", "stages[0].tools"]},
+    {"slide": 12, "nativeTitle": "SonarQube and our rules gate it", "say": "SonarQube and the team's rules gate the merge request before engineer review.", "src": ["automation.flow[3]"]},
+    {"slide": 13, "nativeTitle": "Inside the check gate", "say": "Inside the gate, SonarQube and the team's rules check the merge request.", "src": ["automation.flow[3]"]},
+    {"slide": 14, "nativeTitle": "An engineer reviews and approves", "lead": "Every intake ticket ends with an engineer's review.", "say": "An engineer reviews the merge request and decides whether to approve it. That decision stays with a person.", "src": ["automation.flow[4]", "production.summary"]},
+    {"slide": 15, "nativeTitle": "Inside the engineer review", "say": "This is where a person decides. Every merge request the agents open needs an engineer's approval.", "note": "The source says an engineer reviews and approves each merge request. Do not describe other approvers.", "src": ["automation.flow[4]", "security.review", "autonomy.limits"]},
+    {"slide": 16, "nativeTitle": "The business value", "say": "Defects escaping to UAT fell from 9 a sprint to 4, measured over sprints 41 to 44.", "note": "The client outcome on this card says production in 3.4 days. The engineering clock on the Engineering & Coding numbers stops at the merge request, so do not say the change reaches production in 3.4 days.", "src": ["quality", "northStar.clientOutcome"]},
+    {"slide": 17, "nativeTitle": "Demo", "say": "The team's recording shows the same run in production: story to merge request in twelve minutes.", "note": "Recorded on 14 October 2026. The link under The recording opens the video.", "src": ["demo", "adoption.proof[0]"]},
+    {"slide": 18, "nativeTitle": "Engineering & Coding: what changed", "say": "Time from ticket to merge request fell from 6.1 days to 3.4. The agent now writes about 60 percent of the stories. That share is an estimate.", "note": "Baseline: sprints 36 to 40. Comparison: sprints 41 to 44, from Jira and GitLab timestamps. This clock stops at the merge request.", "src": ["stages[0].metrics", "context.baseline"]},
+    {"slide": 26, "nativeTitle": "The client", "say": "The head of claims put it this way on 2 October: 'The intake backlog is the shortest it has been in two years.'", "src": ["customer.feedback[0]", "extra[2]"]},
+    {"slide": 31, "nativeTitle": "Thank you", "say": "Agents now write the story, the code and the tests, and an engineer still decides what is approved. Which step would you like to see again?", "note": "Backup slides after this one: How a run starts, Evals (36 of 40 reference stories), Security, Autonomy, What it costs ($7.80 per medium story, measured) and adoption across the team.", "src": ["automation.flow", "coverage.evals", "costs.perUnit[0]"]},
+    {"slide": 4, "nativeTitle": "How a run starts"},
+    {"slide": 20, "nativeTitle": "Evals"},
+    {"slide": 21, "nativeTitle": "Security"},
+    {"slide": 22, "nativeTitle": "Autonomy"},
+    {"slide": 25, "nativeTitle": "What it costs"},
+    {"slide": 27, "nativeTitle": "11 of 14 people in the team, in every role"}
+  ]
+}
