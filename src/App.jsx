@@ -500,6 +500,43 @@ function App() {
         </div>
       </section>
 
+      {/* Cloudyna video carousel */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="mb-8">
+            <div className="flex items-center gap-3 mb-1">
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-ali-orange/10 text-ali-orange rounded-full text-xs font-bold">
+                <Mic size={14} /> Cloudyna Meetup Warszawa · 26 Nov 2026
+              </span>
+            </div>
+            <h3 className="text-2xl md:text-3xl font-serif font-bold text-ali-heading">From the event — live clips</h3>
+            <p className="text-sm text-gray-500 mt-1">Swipe through moments from the evening meetup on agentic AI in regulated environments.</p>
+          </div>
+          <div
+            className="flex gap-4 overflow-x-auto pb-3"
+            style={{ scrollSnapType: 'x mandatory', WebkitOverflowScrolling: 'touch' }}
+          >
+            {['01','02','03','04','05','06','07'].map((n) => (
+              <div
+                key={n}
+                className="flex-shrink-0 rounded-2xl overflow-hidden border border-gray-100 shadow-sm bg-black"
+                style={{ scrollSnapAlign: 'start', width: 'min(320px, 80vw)' }}
+              >
+                <video
+                  src={`./talks/cloudyna-${n}.mp4`}
+                  muted
+                  loop
+                  playsInline
+                  controls
+                  preload="metadata"
+                  className="w-full h-52 object-cover"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <div className="section-divider mx-4" aria-hidden="true" />
 
       {/* About Section — Compact */}
