@@ -37,7 +37,7 @@ const ARTICLES = [
 ];
 
 const FEATURED = [
-  ['Thank you for this comprehensive and to the point series. I was able to clear the ccaf test just by studying from it.', 'EPAM community member', 'We Are Community · Valuable Article'],
+  ['Thank you for this comprehensive and to the point series. I was able to clear the ccaf test just by studying from it.', 'Shubhi Verma', 'We Are Community · Valuable Article'],
   ['Thank you for putting together the Claude exam preparation document. Your effort, attention to detail, and time invested in creating such a well-organized resource are truly appreciated. It will be a valuable guide for the entire team.', 'Irena J.', '06 Jul 2026'],
   ['Thank you so much, Vamsi, for these clear and insightful Claude learning articles! Your explanations and examples are wonderfully easy to grasp. Fantastic work!', 'Cloud Poland reader', ''],
   ['I appreciate the daily #30DaysofClaude articles. I have found them insightful and educational. This content will help me focus on the right concepts for the exam.', 'Will R.', '24 Jun 2026'],
