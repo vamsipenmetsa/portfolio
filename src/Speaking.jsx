@@ -24,13 +24,13 @@ const LONG_BIO =
 
 const GALLERY = [
   { file: 'wawtech-dslr-title-wide', alt: 'Full house at WAWTech 2026 Engineering stage — The Harness Layer title slide with Vamsi Penmetsa speaker card and audience visible', caption: 'Opening the Engineering stage · 300+ in the room' },
-  { file: 'wawtech-dslr-presenting', alt: 'Vamsi Penmetsa presenting The Harness Layer at WAWTech 2026 with the full title slide, EPAM byline and WAWTech banner visible', caption: 'Presenting The Harness Layer to the room' },
-  { file: 'wawtech-dslr-title-close', alt: 'The Harness Layer: Running AI Platforms in Regulated Environments title slide at WAWTech 2026 with Vamsi Penmetsa and speaker column', caption: 'The Harness Layer title slide — WAWTech 2026' },
-  { file: 'wawtech-dslr-llm-side', alt: 'Vamsi Penmetsa beside the From LLM to Agentic AI: each step adds one thing slide at WAWTech 2026', caption: 'From LLM → RAG → AI agent → Agentic AI' },
-  { file: 'wawtech-dslr-llm-wide', alt: 'Wide audience shot at WAWTech 2026 with From LLM to Agentic AI slide on the big screen', caption: 'Full-room view — WAWTech Engineering stage' },
+  { file: 'wawtech-pro-stage-wide', alt: 'Wide stage view at WAWTech 2026 — Vamsi Penmetsa presenting the From LLM to Agentic AI slide with the full audience wearing headsets in the foreground', caption: 'Full house — WAWTech Engineering stage' },
+  { file: 'wawtech-pro-presenting-banner', alt: 'Vamsi Penmetsa on stage at WAWTech 2026 with the WAWTech banner and speaker column beside him', caption: 'On the WAWTech Engineering stage' },
+  { file: 'wawtech-pro-with-speaker-col', alt: 'Vamsi Penmetsa presenting at WAWTech 2026 beside the speaker column showing VAMSI PENMETSA · AI Systems Architect @ EPAM', caption: 'The Harness Layer · AI Systems Architect @ EPAM' },
+  { file: 'wawtech-pro-llm-audience', alt: 'Vamsi Penmetsa presenting the From LLM to Agentic AI: each step adds one thing slide at WAWTech 2026 with the full audience visible', caption: 'From LLM to agentic AI: each step adds one thing' },
+  { file: 'wawtech-pro-qa-portrait', alt: 'Vamsi Penmetsa engaged in conversation at the Q&A board after the WAWTech 2026 talk', caption: 'Post-talk Q&A — deep in conversation' },
+  { file: 'wawtech-pro-qa-close', alt: 'Close portrait of Vamsi Penmetsa at the Q&A board, talking with attendees after the WAWTech 2026 talk', caption: 'Q&A — answering audience questions' },
   { file: 'cloudyna-room', alt: 'Audience at the Cloudyna Meetup Warszawa watching the talk', caption: 'Cloudyna Meetup Warszawa — evening session' },
-  { file: 'wawtech-dslr-qa-group', alt: 'Vamsi Penmetsa in a group photo with attendees at the Q&A board after the WAWTech talk', caption: 'Post-talk Q&A — connecting with the audience' },
-  { file: 'wawtech-dslr-stage', alt: 'Vamsi Penmetsa standing alone on the WAWTech 2026 Engineering stage with the illuminated WAWTech logo backdrop', caption: 'On the WAWTech Engineering stage' },
 ];
 
 function CopyBio({ label, text }) {
