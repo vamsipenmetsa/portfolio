@@ -1,7 +1,7 @@
 import React from 'react';
 import { Mic, Calendar, MapPin, Users, ArrowRight, ExternalLink, Mail, Copy, Check } from 'lucide-react';
 
-const img = (file) => `${import.meta.env.BASE_URL}talks/${file}.webp`;
+const img = (file, ext = 'webp') => `${import.meta.env.BASE_URL}talks/${file}.${ext}`;
 const SPEAK_MAILTO = 'mailto:vamsivarmapenmatsa@gmail.com?subject=Speaking%20invitation&body=Event%3A%0ADate%3A%0ALocation%3A%0AAudience%20size%3A%0ATopic%20of%20interest%3A';
 
 const TOPICS = [
@@ -23,12 +23,14 @@ const LONG_BIO =
   ' He has conducted 200+ technical interviews across Azure, SRE, DevOps, Python and AWS, and organised the EPAM AI Hackathon 2025. Drawing on EPAM’s work with enterprise clients, he speaks on what it takes to run AI agents where compliance is non-negotiable: guardrails that don’t kill velocity, compliance automation, and the path from proof of concept to production.';
 
 const GALLERY = [
-  { file: 'wawtech-title-slide', alt: 'Vamsi Penmetsa on stage at WAWTech 2026 in front of The Harness Layer title slide', caption: 'WAWTech 2026 — The Harness Layer' },
-  { file: 'wawtech-maker-checker', alt: 'Slide titled A different model for the maker and the checker, shown to a WAWTech audience wearing headsets', caption: 'A different model for the maker and the checker' },
-  { file: 'wawtech-llm-to-agentic', alt: 'Slide titled From LLM to agentic AI: each step adds one thing, on the WAWTech stage', caption: 'From LLM to agentic AI: each step adds one thing' },
-  { file: 'cloudyna-room', alt: 'Audience at the Cloudyna Meetup Warszawa watching the talk', caption: 'Cloudyna Meetup Warszawa — full room' },
-  { file: 'wawtech-qa-selfie', alt: 'Vamsi Penmetsa with attendees at the Q&A board after the WAWTech talk', caption: 'Q&A with attendees after the talk' },
-  { file: 'wawtech-harness-layer', alt: 'Vamsi Penmetsa speaking beside The Harness Layer slide and WAWTech banner', caption: 'Harness Layer on the Engineering stage' },
+  { file: 'wawtech-dslr-title-wide', alt: 'Full house at WAWTech 2026 Engineering stage — The Harness Layer title slide with Vamsi Penmetsa speaker card and audience visible', caption: 'Opening the Engineering stage · 300+ in the room' },
+  { file: 'wawtech-dslr-presenting', alt: 'Vamsi Penmetsa presenting The Harness Layer at WAWTech 2026 with the full title slide, EPAM byline and WAWTech banner visible', caption: 'Presenting The Harness Layer to the room' },
+  { file: 'wawtech-dslr-title-close', alt: 'The Harness Layer: Running AI Platforms in Regulated Environments title slide at WAWTech 2026 with Vamsi Penmetsa and speaker column', caption: 'The Harness Layer title slide — WAWTech 2026' },
+  { file: 'wawtech-dslr-llm-side', alt: 'Vamsi Penmetsa beside the From LLM to Agentic AI: each step adds one thing slide at WAWTech 2026', caption: 'From LLM → RAG → AI agent → Agentic AI' },
+  { file: 'wawtech-dslr-llm-wide', alt: 'Wide audience shot at WAWTech 2026 with From LLM to Agentic AI slide on the big screen', caption: 'Full-room view — WAWTech Engineering stage' },
+  { file: 'cloudyna-room', alt: 'Audience at the Cloudyna Meetup Warszawa watching the talk', caption: 'Cloudyna Meetup Warszawa — evening session' },
+  { file: 'wawtech-dslr-qa-group', alt: 'Vamsi Penmetsa in a group photo with attendees at the Q&A board after the WAWTech talk', caption: 'Post-talk Q&A — connecting with the audience' },
+  { file: 'wawtech-dslr-stage', alt: 'Vamsi Penmetsa standing alone on the WAWTech 2026 Engineering stage with the illuminated WAWTech logo backdrop', caption: 'On the WAWTech Engineering stage' },
 ];
 
 function CopyBio({ label, text }) {
@@ -80,7 +82,7 @@ export default function Speaking() {
             {/* WAWTech */}
             <article className="bg-white rounded-3xl shadow-2xl border border-gray-100 overflow-hidden flex flex-col">
               <div className="relative">
-                <img src={img('wawtech-opening-stage')} alt="Vamsi Penmetsa presenting The Harness Layer on the WAWTech 2026 Engineering stage" width={1800} height={1013} loading="lazy" decoding="async" className="w-full h-auto max-h-[380px] object-cover object-center" />
+                <img src={img('wawtech-dslr-title-wide')} alt="Full house at WAWTech 2026 Engineering stage — audience in the foreground, The Harness Layer title slide and Vamsi Penmetsa speaker card on screen" width={2000} height={1500} loading="lazy" decoding="async" className="w-full h-auto max-h-[380px] object-cover object-center" />
                 <span className="absolute top-4 left-4 px-3 py-1.5 bg-white/90 backdrop-blur-sm text-ali-heading text-xs font-bold rounded-full shadow-lg">Opening session · Day 1</span>
               </div>
               <div className="p-8 flex-1 flex flex-col">
@@ -134,15 +136,15 @@ export default function Speaking() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-serif font-bold mb-3">On Stage</h2>
-            <p className="text-gray-500 text-lg">Moments from WAWTech 2026 and Cloudyna Warszawa.</p>
+            <p className="text-gray-500 text-lg">DSLR shots from WAWTech 2026 and Cloudyna Warszawa — 26 November 2026.</p>
           </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {GALLERY.map((g) => (
               <figure key={g.file} className="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                 <a href={img(g.file)} target="_blank" rel="noopener noreferrer">
-                  <img src={img(g.file)} alt={g.alt} loading="lazy" decoding="async" className="w-full h-64 object-cover" />
+                  <img src={img(g.file)} alt={g.alt} loading="lazy" decoding="async" className="w-full h-52 object-cover" />
                 </a>
-                <figcaption className="p-4 text-sm text-gray-600">{g.caption}</figcaption>
+                <figcaption className="px-4 py-3 text-xs font-medium text-gray-600 leading-snug">{g.caption}</figcaption>
               </figure>
             ))}
           </div>

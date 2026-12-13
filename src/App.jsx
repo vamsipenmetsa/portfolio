@@ -503,24 +503,42 @@ function App() {
       {/* Cloudyna video carousel */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="mb-8">
-            <div className="flex items-center gap-3 mb-1">
+          <div className="mb-10">
+            <div className="flex flex-wrap items-center gap-2 mb-4">
               <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-ali-orange/10 text-ali-orange rounded-full text-xs font-bold">
-                <Mic size={14} /> Cloudyna Meetup Warszawa · 26 Nov 2026
+                <Mic size={14} /> Cloudyna Meetup Warszawa
+              </span>
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-gray-100 text-gray-600 rounded-full text-xs font-bold">
+                <Calendar size={13} /> 26 November 2026 · Evening
+              </span>
+              <span className="inline-flex items-center gap-2 px-3 py-1.5 bg-gray-100 text-gray-600 rounded-full text-xs font-bold">
+                <MapPin size={13} /> Warsaw, Poland
               </span>
             </div>
-            <h3 className="text-2xl md:text-3xl font-serif font-bold text-ali-heading">From the event — live clips</h3>
-            <p className="text-sm text-gray-500 mt-1">Swipe through moments from the evening meetup on agentic AI in regulated environments.</p>
+            <h3 className="text-2xl md:text-3xl font-serif font-bold text-ali-heading mb-2">
+              How to adopt the agentic AI harness in regulated environments?
+            </h3>
+            <p className="text-gray-600 leading-relaxed max-w-3xl text-sm">
+              Live clips from the full evening session — covering the harness layer concept, governance patterns that don't kill velocity, the maker-checker model, and the path from AI experiment to enterprise-scale deployment where compliance is non-negotiable.
+            </p>
           </div>
           <div
-            className="flex gap-4 overflow-x-auto pb-3"
+            className="flex gap-5 overflow-x-auto pb-4"
             style={{ scrollSnapType: 'x mandatory', WebkitOverflowScrolling: 'touch' }}
           >
-            {['01','02','03','04','05','06','07'].map((n) => (
+            {[
+              { n: '01', label: 'Opening — agentic AI meets regulated environments' },
+              { n: '02', label: 'Introducing the harness layer' },
+              { n: '03', label: 'From LLM to agentic AI: each step adds one thing' },
+              { n: '04', label: 'Governance patterns that don\'t kill velocity' },
+              { n: '05', label: 'The maker-checker pattern' },
+              { n: '06', label: 'From experiment to enterprise deployment' },
+              { n: '07', label: 'Q&A with the audience' },
+            ].map(({ n, label }) => (
               <div
                 key={n}
                 className="flex-shrink-0 rounded-2xl overflow-hidden border border-gray-100 shadow-sm bg-black"
-                style={{ scrollSnapAlign: 'start', width: 'min(320px, 80vw)' }}
+                style={{ scrollSnapAlign: 'start', width: 'min(340px, 85vw)' }}
               >
                 <video
                   src={`./talks/cloudyna-${n}.mp4`}
@@ -529,11 +547,19 @@ function App() {
                   playsInline
                   controls
                   preload="metadata"
-                  className="w-full h-52 object-cover"
+                  className="w-full h-52 object-cover bg-black"
                 />
+                <div className="p-3 bg-white border-t border-gray-100">
+                  <p className="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-0.5">Clip {parseInt(n)} of 7</p>
+                  <p className="text-sm font-semibold text-ali-heading leading-snug">{label}</p>
+                </div>
               </div>
             ))}
           </div>
+          <p className="text-xs text-gray-400 mt-2 flex items-center gap-1">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M5 12H19M12 5l7 7-7 7"/></svg>
+            Scroll to watch all 7 clips
+          </p>
         </div>
       </section>
 
