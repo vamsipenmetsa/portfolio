@@ -65,7 +65,7 @@ const FEEDBACK_BADGES = [
 ];
 
 const STATS = [
-  { value: "CEO's Bravo", label: 'AI adoption award' },
+  { value: '2×', label: "CEO's award" },
   { value: '21', label: 'Engineers enabled' },
   { value: '30', label: 'Claude articles' },
   { value: '200+', label: 'Technical interviews' },
@@ -119,7 +119,7 @@ export default function Recognition() {
             Driving AI Adoption, <span className="text-ali-orange">Recognised by Leadership</span>
           </h2>
           <p className="text-gray-500 text-lg mt-4 max-w-2xl mx-auto">
-            From the CEO&rsquo;s Bravo to client delivery feedback &mdash; leading AI adoption for a 21-engineer team building ML models for regulated finance.
+            Two CEO awards, Cloud Discipline recognition, AI Ambassador &mdash; leading AI adoption for engineers across EPAM and building ML platforms for regulated finance.
           </p>
         </div>
 
@@ -133,11 +133,11 @@ export default function Recognition() {
           ))}
         </div>
 
-        {/* CEO Bravo + Ambassador */}
+        {/* CEO Recognition — two awards */}
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           <article className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 border-t-4 border-t-ali-yellow hover:shadow-xl hover:-translate-y-1 transition-all">
             <div className="flex items-center justify-between gap-4 mb-5">
-              <img src={badge('ceo-bravo')} alt="EPAM.AI CEO's Bravo badge" width={88} height={88} className="w-[88px] h-[88px] rounded-full drop-shadow-lg" loading="lazy" />
+              <img src={badge('ceo-bravo')} alt="EPAM.AI CEO's Bravo badge" width={88} height={88} className="w-[88px] h-[88px] rounded-full drop-shadow-lg" loading="lazy" fetchPriority="high" />
               <span className="text-xs font-bold px-3 py-1.5 bg-ali-yellow/25 text-yellow-800 rounded-full">CEO Award</span>
             </div>
             <h3 className="text-2xl font-serif font-bold mb-1">CEO&rsquo;s Bravo &mdash; AI Adoption</h3>
@@ -148,6 +148,22 @@ export default function Recognition() {
             <p className="text-xs font-semibold text-gray-400 mt-5 pt-4 border-t border-gray-100">From the CEO</p>
           </article>
 
+          <article className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 border-t-4 border-t-ali-orange hover:shadow-xl hover:-translate-y-1 transition-all relative overflow-hidden">
+            <span className="absolute top-4 right-4 text-[10px] font-bold px-2.5 py-1 bg-ali-orange/15 text-ali-orange rounded-full tracking-wide">16 Dec 2026</span>
+            <div className="flex items-center gap-4 mb-5">
+              <img src={badge('ceo-big-thanks')} alt="EPAM.AI CEO's Big Thanks badge" width={88} height={88} className="w-[88px] h-[88px] rounded-full drop-shadow-lg" loading="lazy" />
+            </div>
+            <h3 className="text-2xl font-serif font-bold mb-1">CEO&rsquo;s Big Thanks &mdash; AI Ambassador</h3>
+            <p className="text-sm text-gray-500 mb-5">Going Extra Mile &middot; From Balazs Fejes, CEO</p>
+            <Quote accent="border-ali-orange">
+              Thank you for everything you did as an AI Ambassador this year! By sharing what you know and helping others learn by doing, you made AI easier to approach for many of your colleagues. This is how we make it real, and how we become an AI&#8209;native EPAM.
+            </Quote>
+            <p className="text-xs font-semibold text-gray-400 mt-5 pt-4 border-t border-gray-100">16 Dec 2026 &middot; From Balazs Fejes, CEO</p>
+          </article>
+        </div>
+
+        {/* AI Ambassador */}
+        <div className="grid md:grid-cols-2 gap-6 mb-6">
           <article className="bg-white rounded-3xl p-8 shadow-sm border border-gray-100 border-t-4 border-t-purple-500 hover:shadow-xl hover:-translate-y-1 transition-all">
             <div className="flex items-center justify-between gap-4 mb-5">
               <img src={badge('ai-ambassador')} alt="EPAM.AI Ambassador badge" width={88} height={88} className="w-[88px] h-[88px] rounded-full drop-shadow-lg" loading="lazy" />
@@ -160,7 +176,53 @@ export default function Recognition() {
             </Quote>
             <p className="text-xs font-semibold text-gray-400 mt-5 pt-4 border-t border-gray-100">06 May 2025 &middot; From EPAM.AI</p>
           </article>
+
+          {/* AI/Run Mission Graduate */}
+          <article className="bg-gradient-to-br from-orange-50 via-white to-ali-cream rounded-3xl p-8 shadow-sm border border-gray-100 border-t-4 border-t-orange-500 hover:shadow-xl hover:-translate-y-1 transition-all relative overflow-hidden">
+            <span className="absolute top-4 right-4 text-[10px] font-bold px-2.5 py-1 bg-orange-500/15 text-orange-700 rounded-full tracking-wide">09 Dec 2026</span>
+            <div className="flex items-center gap-4 mb-5">
+              <img src={badge('airun-mission-graduate')} alt="AI/Run Mission 2026 Graduate badge" width={88} height={88} className="w-[88px] h-[88px] rounded-full drop-shadow-lg" loading="lazy" />
+            </div>
+            <h3 className="text-2xl font-serif font-bold mb-1">AI/Run Mission 2026 Graduate</h3>
+            <p className="text-sm text-gray-500 mb-5">Growing Continuously &middot; AI/Run Mission</p>
+            <Quote accent="border-orange-400">
+              Congratulations! You have successfully completed AI/Run Mission 2026: Build Your AI Factory! Throughout the mission, you&rsquo;ve invested your time, effort, and creativity in exploring new AI possibilities, developing your skills, and discovering how AI can transform the way we work.
+            </Quote>
+            <p className="text-xs font-semibold text-gray-400 mt-5 pt-4 border-t border-gray-100">09 Dec 2026 &middot; From AI/Run Mission</p>
+          </article>
         </div>
+
+        {/* Cloud Discipline Awards — both Dec 2026 */}
+        <article className="bg-gradient-to-br from-sky-50 via-white to-ali-cream rounded-3xl p-8 md:p-10 shadow-sm border border-gray-100 border-t-4 border-t-sky-500 mb-6">
+          <div className="flex items-center justify-between flex-wrap gap-3 mb-2">
+            <span className="text-xs font-bold px-3 py-1.5 bg-sky-100 text-sky-800 rounded-full">Cloud Discipline</span>
+            <span className="text-xs font-bold px-3 py-1.5 bg-gray-100 text-gray-600 rounded-full">Going Extra Mile &middot; 17 Dec 2026</span>
+          </div>
+          <h3 className="text-2xl md:text-3xl font-serif font-bold mt-3 mb-1">Cloud Discipline Recognition</h3>
+          <p className="text-sm text-gray-500 mb-8">Two awards from the Cloud Discipline on the same day</p>
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="flex flex-col gap-4">
+              <img src={badge('cloud-pro-ai-visionary')} alt="Cloud Pro AI Visionary badge" width={80} height={80} className="w-20 h-20 rounded-full drop-shadow-lg" loading="lazy" />
+              <div>
+                <h4 className="font-bold text-lg text-ali-heading">Cloud Pro AI Visionary</h4>
+                <p className="text-xs text-gray-500 mb-3">Going Extra Mile &middot; From Cloud Discipline</p>
+              </div>
+              <Quote accent="border-sky-400">
+                Thank you, Vamsi, for being an ambassador of the Cloud Discipline in AI-related work. Your leadership and expertise help shape our collaboration and learning in AI initiatives. Your insights set a high standard and open up new horizons in the field of AI. Keep leading the way forward and sharing your vision of the future!
+              </Quote>
+            </div>
+            <div className="flex flex-col gap-4">
+              <img src={badge('cloud-pro-contribution-hero')} alt="Cloud Pro Contribution Hero badge" width={80} height={80} className="w-20 h-20 rounded-full drop-shadow-lg" loading="lazy" />
+              <div>
+                <h4 className="font-bold text-lg text-ali-heading">Cloud Pro Contribution Hero</h4>
+                <p className="text-xs text-gray-500 mb-3">Going Extra Mile &middot; From Cloud Discipline</p>
+              </div>
+              <Quote accent="border-sky-500">
+                Thank you, Vamsi, for your dedicated contributions and consistent support across both our Cloud Discipline and company-wide activities. Your active involvement significantly enhances the quality and impact of our discipline and company initiatives. Thanks to your energy and commitment to our shared goals, our team environment becomes even more productive, and our projects reach new heights across the wider organization.
+              </Quote>
+            </div>
+          </div>
+        </article>
 
         {/* AI Champion */}
         <article className="bg-gradient-to-br from-ali-blue/10 via-white to-ali-blue/5 rounded-3xl p-8 md:p-10 shadow-sm border border-gray-100 border-t-4 border-t-ali-blue-dark mb-6">
